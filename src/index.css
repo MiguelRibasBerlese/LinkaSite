@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #6B21A8;
+  --color-accent: #8547E4;
+  --color-white: #FFFFFF;
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'Outfit', sans-serif;
+  --font-italic: 'Playfair Display', serif;
+  --font-legacy: 'DM Sans', sans-serif;
+}
+
+body {
+  background-color: var(--color-bg);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
